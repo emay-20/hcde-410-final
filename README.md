@@ -16,12 +16,12 @@ How does on-time performance vary across different bus routes in Seattle, and to
 ### Methodology & Findings Summary
 I used Python to conduct a quantitative analysis of my datasets and examine the relationship between bus-lane coverage and on-time performance across 69 bus routes in Seattle. I used descriptive statistics, interactive maps, and correlational analysis to answer my research questions. I found that both on-time performance and estimated transit-lane coverage varied widely across routes, but there was a very weak relationship between the two variables (r = 0.059).
 
-## **How to run it**
+## How to run it
 1. Clone or download this repository.
 2. Open the repository in Jupyter Notebook or JupyterLab.
 3. Open `FinalReport.ipynb`, which contains my full research 
    report and reproducible code.
-4. Make sure the required Python packages are installed:
+4. Make sure the required Python packages are installed. A code cell for installing additional required packages is provided in the Data Setup section of the notebook.
    - pandas
    - geopandas
    - matplotlib
@@ -29,9 +29,14 @@ I used Python to conduct a quantitative analysis of my datasets and examine the 
    - numpy
    - folium
    - mapclassify
-
-A code cell for installing additional required packages is provided at the beginning of the notebook.
 5. Run all cells in the notebook in order from top to bottom.
+
+## Viewing Interactive Maps
+The interactive maps do not display directly on GitHub.
+To view and interact with the maps, download the following
+HTML files and open them in a web browser.
+- [Figure 1: On-Time Performance](ontime_map.html)
+- [Figure 2: Distribution of Transit Lanes](lane_map.html)
 
 ## Data Sources
 ### 1. Transit Lanes
@@ -74,6 +79,6 @@ See the [LICENSE](LICENSE) file for information about this project's license.
 ## AI Use
 I used ChatGPT to help gauge the feasibility of my research question and understand what I would need to do to connect and compare my King County Metro Routes and Transit Lanes datasets. This helped inform the writing of my methodology section, particularly how I would use the geographic data to estimate transit-lane coverage.
 
-I also used ChatGPT to generate all the Python code for my data analysis and visualizations. I used it to debug errors, understand the syntax of the code it was doing, and make adjustments to the code/visualizations based on how I wanted to conduct and present my analysis.
+I also used ChatGPT to generate all the Python code for my data analysis and visualizations. I used it to debug errors, understand the syntax of the code it generated, and make adjustments to the code/visualizations based on how I wanted to conduct and present my analysis.
 
 In addition, I used ChatGPT to check for major grammatical and spelling errors in my writing, and to draft my README.
