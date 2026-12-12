@@ -31,13 +31,6 @@ I used Python to conduct a quantitative analysis of my datasets and examine the 
    - mapclassify
 5. Run all cells in the notebook in order from top to bottom.
 
-## Viewing Interactive Maps
-The interactive maps do not display directly on GitHub.
-To view and interact with the maps, download the following
-HTML files and open them in a web browser.
-- [Figure 1: On-Time Performance](ontime_map.html)
-- [Figure 2: Distribution of Transit Lanes](lane_map.html)
-
 ## Data Sources
 ### 1. Transit Lanes
 - **Source:** [City of Seattle - Transit Lanes](https://data-seattlecitygis.opendata.arcgis.com/datasets/SeattleCityGIS::transit-lanes/about)
