@@ -31,6 +31,10 @@ I used Python to conduct a quantitative analysis of my datasets and examine the 
    - mapclassify
 5. Run all cells in the notebook in order from top to bottom.
 
+## Viewing Interactive Maps
+To view the full report with interactive maps, open the
+[notebook through NBViewer](https://nbviewer.org/github/emay-20/hcde-410-final/blob/main/FinalReport.ipynb).
+
 ## Data Sources
 ### 1. Transit Lanes
 - **Source:** [City of Seattle - Transit Lanes](https://data-seattlecitygis.opendata.arcgis.com/datasets/SeattleCityGIS::transit-lanes/about)
