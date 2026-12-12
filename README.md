@@ -29,7 +29,7 @@ I used Python to conduct a quantitative analysis of my datasets and examine the 
    - numpy
    - folium
    - mapclassify
-A code cell for installing additional required packages is provided at the beginning of the notebook.
+    A code cell for installing additional required packages is provided at the beginning of the notebook.
 5. Run all cells in the notebook in order from top to bottom.
 
 ## Data Sources
